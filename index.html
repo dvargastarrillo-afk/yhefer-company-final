@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yhefer Company S.A.C.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Yhefer Company S.A.C.</h1>
+    <p>Venta de equipos de cómputo, accesorios e instalación</p>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="sobre.html">Sobre Nosotros</a>
+      <a href="productos.html">Productos</a>
+      <a href="faq.html">Preguntas Frecuentes</a>
+    </nav>
+  </header>
+
+  <section class="container">
+    <img src="assets/banner.svg" alt="Banner" style="width:100%;border-radius:10px;">
+
+    <h2>Formulario interactivo</h2>
+    <div class="card">
+      <input type="text" id="nombre" placeholder="Ingresa tu nombre"><br><br>
+      <label>Elige tu color favorito:</label>
+      <input type="color" id="color" value="#0b5ed7"><br><br>
+      <button id="saludarBtn" class="btn btn-blue">Mostrar saludo</button>
+      <button id="fondoBtn" class="btn btn-gray">Cambiar fondo</button>
+      <button id="limpiarBtn" class="btn btn-light">Limpiar</button>
+      <p id="saludo"></p>
+      <p id="error" style="color:red;"></p>
+    </div>
+
+    <h2>Contáctanos</h2>
+    <div class="card">
+      <form onsubmit="event.preventDefault();alert('✔️ Mensaje enviado (demo)');this.reset();">
+        <input type="text" placeholder="Tu nombre" required><br><br>
+        <input type="email" placeholder="Tu correo" required><br><br>
+        <textarea placeholder="Tu mensaje" rows="4" required></textarea><br><br>
+        <button type="submit" class="btn btn-blue">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Yhefer Company S.A.C. — Venta y reparación de equipos de cómputo
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
